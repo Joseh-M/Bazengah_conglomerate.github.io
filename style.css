@@ -1,0 +1,27 @@
+:root {
+  --color-bg: #0f0f13;
+  --color-surface: #1a1a24;
+  --color-border: #2e2e42;
+  --color-accent: #6c63ff;
+  --color-accent-hover: #8b85ff;
+  --color-text: #e0dff5;
+  --color-muted: #7b7a99;
+  --color-header-bg: #13131c;
+  --color-footer-bg: #13131c;
+  --color-sidebar-bg: #16161f;
+  --color-panel-bg: #1e1e2e;
+
+  --font-heading: 'Courier New', Courier, monospace;
+  --font-body: Georgia, 'Times New Roman', serif;
+
+  --sidebar-width: 240px;
+  --header-height: 60px;
+  --footer-height: 50px;
+
+  --radius: 8px;
+  --transition: 0.25s ease;
+}
+
+body{
+  background: var(--color-bg);
+}
