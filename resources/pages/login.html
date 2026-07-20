@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="Author" content="Joe_Bazengah">
+  <link rel="stylesheet" href="../../script/script.css">
+  <title>🌾 Little Garden Login.</title>
+</head>
+
+<body>
+  
+  <header>
+    <div class="container">
+      <div class="logo">
+        <h1>🌾 Little <span>Garden</span></h1>
+      </div>
+      <nav>
+        <div class="nav-stripe"></div>
+        <div class="nav-links">
+          <a href="../../index.html" id="nav-home">Home</a>
+          <div class="dropdown">
+            <button id="accountBtn">Account ▾</button>
+            <div class="dropdown-content" id="dropdownMenu">
+              <a href="login.html">Sign In</a>
+              <a href="register.html">Register</a>
+            </div>
+          </div>
+          
+          <div class="dropdown">
+            <button id="farmBtn">Farm Management</button>
+            <div class="dropdown-content" id="drop2">
+              <a href="inventory.html" id="nav-inventory">Inventory</a>
+              <a href="greenhouses.html" id="nav-greenhouses">greenhouses</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <button id="exploreBtn">Explore</button>
+            <div class="dropdown-content" id="drop3">
+              <a href="showroom.html" id="nav-showroom">Showroom</a>
+              <a href="pricing.html">Pricing</a>
+            </div>
+          </div>
+          
+          <a href="contact.html" id="nav-contact">Contact us</a>
+          <button onclick="window.history.back()">Back</button>
+        </div>
+        <div class="nav-stripe2"></div>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="main-area">
+    <div class="container">
+      <div class="glass">
+        
+        <div class="grid">
+          <div class="hud"><div class="boundary">Log In.</div></div>
+          <div class="card" >
+            <div class="form1">
+              <form onsubmit="event.preventDefault(); handleLogin();">
+                <h3 id="formh3">Fill in your details.</h3><br>
+                <label for="Username">Username:</label><br>
+                <input type="text" id="username"  required placeholder="Username"><br><br>
+                <label for="Password">Password:</label><br>
+                <input type="password" required placeholder="password"><br /><br>
+                <button type="submit">Signin</button><br><br>
+                <p>Don't have an account?<br><a href="register.html">Click here</a></p><br><br>
+            </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div class="nav-stripe"></div>
+  <footer>
+    
+    <div class="container">
+      <div class="footer-logo">
+        <h1>🌾 Little <span>Garden</span></h1>
+      </div>
+      <p>Grown with Love. <br> 🌍 Located 800m from Nanyuki Town.<br>email@littlefarmer.org <br /><strong>&COPY; 2026 All Rights Reserved</strong> </p>
+    </div>
+  </footer>
+  <script src="../../script/app.js"></script>
+    <script>
+    function handleLogin() {
+    const username = document.getElementById("username").value;
+    alert(`Login successful! Welcome , ${username}`);
+    window.location.href = "../../../index.html";
+    }
+  </script>
+</body>
+
+</html>
